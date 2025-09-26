@@ -1,0 +1,33 @@
+.post-img{width: 100%;}
+.bold{font-weight: bold;}
+
+
+p{
+    font-size: 30px;
+    margin: 0;
+}
+
+.info{
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.reactions{
+    margin: 30px 20px;
+    display: flex;
+    gap: 20px;
+}
+
+.react{
+    height: 100px;
+}
+
+.likes{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 0 20px;
+    margin-bottom: 50px;
+}

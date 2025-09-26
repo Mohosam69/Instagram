@@ -1,0 +1,19 @@
+
+
+
+header{
+  border-bottom: 2px solid #C6C6C6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.logo{
+  height: 120px;
+}
+
+.avatar{
+  height: 100px;
+  border-radius: 50%;
+}
